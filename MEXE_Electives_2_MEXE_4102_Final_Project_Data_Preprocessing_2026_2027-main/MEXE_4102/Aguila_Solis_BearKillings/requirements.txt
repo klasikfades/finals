@@ -1,0 +1,7 @@
+# Libraries used by notebooks/BearKillings_Final_Aguila_Solis.ipynb
+# Tested with: pandas 3.1.2, numpy 2.5.5, matplotlib 3.11.2, scikit-learn 1.9.1
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+jupyter>=1.0
