@@ -43,7 +43,7 @@
 | **Group name** | Aguila & Solis |
 | **Members** | Aguila, Carl Michael P. · Solis, John King Louies |
 | **Topic** | North American bear killings: recorded fatal bear attacks, 1901 to 2018 |
-| **Video link** | **TODO: paste the unlisted YouTube or Google Drive link here** |
+| **Video link** | **https://youtu.be/M59Tl09LgTc** |
 
 ## 2. Dataset
 
